@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* Zeminler — soft dark */
+  --color-bg-base: #141419;
+  --color-bg-elevated: #1A1A22;
+  --color-bg-tinted-purple: #1F1A2E;
+  --color-bg-tinted-pink: #241A26;
+  --color-bg-tinted-red: #26191C;
+  --color-bg-sidebar: #0F0F14;
+
+  /* Metin */
+  --color-text-primary: #F5F5F7;
+  --color-text-secondary: #A1A1AA;
+  --color-text-muted: #71717A;
+
+  /* Aksan */
+  --color-purple-300: #C4B5FD;
+  --color-purple-400: #A78BFA;
+  --color-purple-500: #8B5CF6;
+  --color-purple-600: #7C3AED;
+
+  --color-pink-300: #F9A8D4;
+  --color-pink-400: #F472B6;
+  --color-pink-500: #EC4899;
+
+  --color-red-300: #FCA5A5;
+  --color-red-400: #F87171;
+  --color-red-500: #EF4444;
+
+  /* Badge */
+  --color-emerald-400: #34D399;
+  --color-amber-400: #FBBF24;
+
+  /* Nötr */
+  --color-neutral-800: #27272A;
+  --color-neutral-700: #3F3F46;
+  --color-neutral-600: #52525B;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-bg-base);
+  color: var(--color-text-primary);
+}
