@@ -15,28 +15,28 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://SITE-DOMAIN.com'),
+  metadataBase: new URL('https://hatayesc.com'),
   title: {
-    default: 'Hatay Araç Eskort — Güvenilir Firmalar Tek Platformda',
-    template: '%s | Hatay Araç Eskort',
+    default: 'Hatay VIP Eskort — Güvenilir Eskortlar Tek Platformda',
+    template: '%s | Hatay VIP Eskort',
   },
   description:
-    'Hatay ve çevresinde ağır tonaj, gabari dışı yük ve VIP araç eskort hizmeti veren güvenilir firmaları karşılaştırın, doğrudan iletişime geçin.',
+    'Hatay ve çevresinde Güvenilir Ve Gerçek Eskort, İskenderun , Arsuz , Dörtyol ve Antakya VIP eskort hizmeti veren tek güvenilir firma, doğrudan kızlarla konuşun.',
   keywords: [
-    'Hatay araç eskort',
-    'İskenderun konvoy eskort',
-    'Hatay pilot araç',
-    'gabari dışı yük eskortu Hatay',
-    'ağır tonaj eskort Hatay',
-    'VIP araç eskort Hatay',
-    'Hatay lojistik eskort',
-    'Antakya araç eskort',
+    'Hatay eskort',
+    'İskenderun eskort',
+    'Arsuz eskort',
+    'Hatay escort',
+    'Dörtyol eskort',
+    'VIP eskort Hatay',
+    'Hatay gerçek eskort',
+    'Antakya eskort',
   ],
   openGraph: {
-    title: 'Hatay Araç Eskort — Güvenilir Firmalar Tek Platformda',
-    description: 'Hatay ve çevresinde araç eskort hizmeti veren firmaları bul.',
-    url: 'https://SITE-DOMAIN.com',
-    siteName: 'Hatay Araç Eskort',
+    title: 'Hatay VIP Eskort — Güvenilir Eskortlar Tek Platformda',
+    description: 'Hatay ve çevresinde VIP eskort hizmeti veren kızları bul.',
+    url: 'https://hatayesc.com',
+    siteName: 'Hatay VIP Eskort',
     locale: 'tr_TR',
     type: 'website',
     images: ['/images/og-image.jpg'],
@@ -44,6 +44,9 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+  },
+  icons: {
+    icon: '/favicon.ico',
   },
 };
 
